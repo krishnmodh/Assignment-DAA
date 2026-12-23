@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/krishnmodh/Assignment-DAA/tree/master/0053-maximum-subarray) |
+| [0397-integer-replacement](https://github.com/krishnmodh/Assignment-DAA/tree/master/0397-integer-replacement) |
 ## String
 |  |
 | ------- |
@@ -72,4 +73,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/krishnmodh/Assignment-DAA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+## Greedy
+|  |
+| ------- |
+| [0397-integer-replacement](https://github.com/krishnmodh/Assignment-DAA/tree/master/0397-integer-replacement) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0397-integer-replacement](https://github.com/krishnmodh/Assignment-DAA/tree/master/0397-integer-replacement) |
+## Memoization
+|  |
+| ------- |
+| [0397-integer-replacement](https://github.com/krishnmodh/Assignment-DAA/tree/master/0397-integer-replacement) |
 <!---LeetCode Topics End-->
