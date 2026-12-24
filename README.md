@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/krishnmodh/Assignment-DAA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0053-maximum-subarray](https://github.com/krishnmodh/Assignment-DAA/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/krishnmodh/Assignment-DAA/tree/master/0088-merge-sorted-array) |
+| [0090-subsets-ii](https://github.com/krishnmodh/Assignment-DAA/tree/master/0090-subsets-ii) |
 | [0162-find-peak-element](https://github.com/krishnmodh/Assignment-DAA/tree/master/0162-find-peak-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/krishnmodh/Assignment-DAA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0912-sort-an-array](https://github.com/krishnmodh/Assignment-DAA/tree/master/0912-sort-an-array) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0090-subsets-ii](https://github.com/krishnmodh/Assignment-DAA/tree/master/0090-subsets-ii) |
 | [0397-integer-replacement](https://github.com/krishnmodh/Assignment-DAA/tree/master/0397-integer-replacement) |
 ## Memoization
 |  |
@@ -90,4 +92,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/krishnmodh/Assignment-DAA/tree/master/0319-bulb-switcher) |
+## Backtracking
+|  |
+| ------- |
+| [0090-subsets-ii](https://github.com/krishnmodh/Assignment-DAA/tree/master/0090-subsets-ii) |
 <!---LeetCode Topics End-->
