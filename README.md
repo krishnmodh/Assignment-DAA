@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/krishnmodh/Assignment-DAA/tree/master/0319-bulb-switcher) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/krishnmodh/Assignment-DAA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 ## Greedy
 |  |
@@ -85,4 +86,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0397-integer-replacement](https://github.com/krishnmodh/Assignment-DAA/tree/master/0397-integer-replacement) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/krishnmodh/Assignment-DAA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
