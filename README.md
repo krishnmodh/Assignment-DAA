@@ -71,11 +71,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/krishnmodh/Assignment-DAA/tree/master/0344-reverse-string) |
+| [3894-traffic-signal-color](https://github.com/krishnmodh/Assignment-DAA/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/krishnmodh/Assignment-DAA/tree/master/0319-bulb-switcher) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/krishnmodh/Assignment-DAA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [3894-traffic-signal-color](https://github.com/krishnmodh/Assignment-DAA/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -98,4 +100,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/krishnmodh/Assignment-DAA/tree/master/0039-combination-sum) |
 | [0090-subsets-ii](https://github.com/krishnmodh/Assignment-DAA/tree/master/0090-subsets-ii) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/krishnmodh/Assignment-DAA/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
