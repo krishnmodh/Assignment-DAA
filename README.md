@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/krishnmodh/Assignment-DAA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0344-reverse-string](https://github.com/krishnmodh/Assignment-DAA/tree/master/0344-reverse-string) |
 | [3894-traffic-signal-color](https://github.com/krishnmodh/Assignment-DAA/tree/master/3894-traffic-signal-color) |
 ## Math
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/krishnmodh/Assignment-DAA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0039-combination-sum](https://github.com/krishnmodh/Assignment-DAA/tree/master/0039-combination-sum) |
 | [0090-subsets-ii](https://github.com/krishnmodh/Assignment-DAA/tree/master/0090-subsets-ii) |
 ## Simulation
@@ -109,4 +111,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/krishnmodh/Assignment-DAA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Hash Table
+|  |
+| ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/krishnmodh/Assignment-DAA/tree/master/0017-letter-combinations-of-a-phone-number) |
 <!---LeetCode Topics End-->
