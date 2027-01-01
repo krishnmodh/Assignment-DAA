@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/krishnmodh/Assignment-DAA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/krishnmodh/Assignment-DAA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/krishnmodh/Assignment-DAA/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/krishnmodh/Assignment-DAA/tree/master/0278-first-bad-version) |
 ## Two Pointers
 |  |
 | ------- |
@@ -115,4 +116,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/krishnmodh/Assignment-DAA/tree/master/0017-letter-combinations-of-a-phone-number) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/krishnmodh/Assignment-DAA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
