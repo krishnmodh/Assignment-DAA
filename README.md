@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/krishnmodh/Assignment-DAA/tree/master/0162-find-peak-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/krishnmodh/Assignment-DAA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0912-sort-an-array](https://github.com/krishnmodh/Assignment-DAA/tree/master/0912-sort-an-array) |
+| [2596-check-knight-tour-configuration](https://github.com/krishnmodh/Assignment-DAA/tree/master/2596-check-knight-tour-configuration) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/krishnmodh/Assignment-DAA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
 |  |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [2596-check-knight-tour-configuration](https://github.com/krishnmodh/Assignment-DAA/tree/master/2596-check-knight-tour-configuration) |
 | [3894-traffic-signal-color](https://github.com/krishnmodh/Assignment-DAA/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
@@ -120,4 +122,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/krishnmodh/Assignment-DAA/tree/master/0278-first-bad-version) |
+## Depth-First Search
+|  |
+| ------- |
+| [2596-check-knight-tour-configuration](https://github.com/krishnmodh/Assignment-DAA/tree/master/2596-check-knight-tour-configuration) |
+## Breadth-First Search
+|  |
+| ------- |
+| [2596-check-knight-tour-configuration](https://github.com/krishnmodh/Assignment-DAA/tree/master/2596-check-knight-tour-configuration) |
+## Matrix
+|  |
+| ------- |
+| [2596-check-knight-tour-configuration](https://github.com/krishnmodh/Assignment-DAA/tree/master/2596-check-knight-tour-configuration) |
 <!---LeetCode Topics End-->
